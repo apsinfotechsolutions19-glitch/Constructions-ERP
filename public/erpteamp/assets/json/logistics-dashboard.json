@@ -1,0 +1,54 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "location": "4832",
+      "start_city": "Mumbai",
+      "start_country": "India",
+      "end_city": "Chennai",
+      "end_country": "India",
+      "warnings": 1,
+      "progress": 92
+    },
+    {
+      "id": 2,
+      "location": "5120",
+      "start_city": "Delhi",
+      "start_country": "India",
+      "end_city": "Pune",
+      "end_country": "India",
+      "warnings": 2,
+      "progress": 68
+    },
+    {
+      "id": 3,
+      "location": "6184",
+      "start_city": "Kolkata",
+      "start_country": "India",
+      "end_city": "Hyderabad",
+      "end_country": "India",
+      "warnings": 3,
+      "progress": 44
+    },
+    {
+      "id": 4,
+      "location": "7319",
+      "start_city": "Ahmedabad",
+      "start_country": "India",
+      "end_city": "Bengaluru",
+      "end_country": "India",
+      "warnings": 4,
+      "progress": 57
+    },
+    {
+      "id": 5,
+      "location": "8045",
+      "start_city": "Surat",
+      "start_country": "India",
+      "end_city": "Nagpur",
+      "end_country": "India",
+      "warnings": 5,
+      "progress": 31
+    }
+  ]
+}
